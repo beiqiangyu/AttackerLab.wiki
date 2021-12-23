@@ -2,3 +2,14 @@
 Finish draft of the project plan. Identifies intended outcomes and project scope. There is a git model design to managing code. And we draw a particular Gantt chart to show the project timeline.
 # 2021-12-22
 Qingfei start to design webpages
+# 2021-12-23
+Group meeting in MS team. We disscuss how interaction between front-end and back-end. We decide separate front-end and back-end. Front-end need send requests to back-end, then back-end responed it. We define a common transfer format that is 
+`{`
+    `"code": 200,`
+    `"data": {`
+        `xxxx`
+    `}`
+`}`
+code used to describe responed status, it could be success(200)or failure(400).
+data used to store some messages that needs to be transferred to the front-end.
+
