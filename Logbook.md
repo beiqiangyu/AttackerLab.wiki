@@ -15,4 +15,7 @@ data used to store some messages that needs to be transferred to the front-end.
 # 2021-12-24
 Hire an database server, database address: rm-bp1o9wwnugfm8cmta.mysql.rds.aliyuncs.com:3306. It allow access from local area network only due to some security problems. Therefore there is a tempporary databases setted up on local virtual machine for help to developing.
 Decide use Mybatis Plus framework to operate database in back-end.
+# 2021-12-25
+There are 10 targets was designed, we made 10 runable back-end by PHP, next step we will put them to Docker.
+
 
