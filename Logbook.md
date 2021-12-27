@@ -17,5 +17,7 @@ Hire an database server, database address: rm-bp1o9wwnugfm8cmta.mysql.rds.aliyun
 Decide use Mybatis Plus framework to operate database in back-end.
 # 2021-12-25
 There are 10 targets was designed, we made 10 runable back-end by PHP, next step we will put them to Docker.
+# 2021-12-26
+We was writing dockerfile for build docker images. Howevery, we met promblems, we required MySQL 5.x version, the it only provided MySQL 8.x version for apt-get install, we had to install it manually. There are much dependences must manually install too, we tried build images many times, finally it was work.
 
 
