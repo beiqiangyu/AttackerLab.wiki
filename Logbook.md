@@ -19,5 +19,6 @@ Decide use Mybatis Plus framework to operate database in back-end.
 There are 10 targets was designed, we made 10 runable back-end by PHP, next step we will put them to Docker.
 # 2021-12-26
 We was writing dockerfile for build docker images. Howevery, we met promblems, we required MySQL 5.x version, the it only provided MySQL 8.x version for apt-get install, we had to install it manually. There are much dependences must manually install too, we tried build images many times, finally it was work.
-
+# 2021-12-30
+Everything was working in local environment, but if we put them to docker, they will return 500. It was mean something wrong in back-end. It lacked error prompt, hence we hard to located where was wrong. Fortunately, we found a way to show errors, we could config apache2.conf, let it to show php error. We found there are some PHP extension missing. We searched how to installed PHP extension in the Internet, it provide lots of way, but none could working, because we use docker ubuntu, it only provide some integral tools. Howevery, after searching for a long time, we found a usefully information, we could just use `apt install php5.6-xxx` command to install extension. These promeblems puzzle us for 4 day, finally we fix it, and we will use 1 or 2 days to finish docker work, and start to build main web site, it will be much easier.
 
