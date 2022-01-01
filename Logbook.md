@@ -24,4 +24,4 @@ Everything was working in local environment, but if we put them to docker, they 
 # 2021-12-30
 Finish dockerfile sql injection, sql injection with waf, and both of them can running successfully.
 # 2021-12-31
-Finsish dockerfile sql blind injection, sql injection advance, and both of them can running successfully.
+Finsish dockerfile sql blind injection, sql injection advance, and both of them can running successfully. We need more time to make dockerfile, becasue we need some time to design vulnerabilities details, although we already know how vulnerabilities work.
