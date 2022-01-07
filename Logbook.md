@@ -27,3 +27,7 @@ Finish dockerfile sql injection, sql injection with waf, and both of them can ru
 Finsish dockerfile sql blind injection, sql injection advance, and both of them can running successfully. We need more time to make dockerfile, becasue we need some time to design vulnerabilities details, although we already know how vulnerabilities work.
 # 2022-01-03
 So far, we already finish all targets, include SQL Injection, SQL Injection with WAF, SQL blind-Injection, SQL Injection Advance, Command Injection, CSRF, DOM XSS, Reflected XSS, Stored XSS and Upload Trojan. All of them have their own dockerfile and they are all runable. Next step we will work for build main website, it should be more simpler.
+#2022-01-05
+Meeting with Professor Xu, we showed our project.
+#2022-01-06
+We finish interface document and start to code front-end.
